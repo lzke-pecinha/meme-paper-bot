@@ -1,7 +1,9 @@
 {
- "saldo": 50.0,
+ "saldo": 49.38537476396825,
  "abertas": {},
- "vistas": [],
+ "vistas": [
+  "7cPg9yKqdpVQ2dNrcGDivuofcbu9iN8UXGHfvcpzwYqk"
+ ],
  "lista": [
   "7cPg9yKqdpVQ2dNrcGDivuofcbu9iN8UXGHfvcpzwYqk",
   "BxiampLkJ2k4VBbe87obyUzNDy3EPk357bNHuoktb1ox",
@@ -30,5 +32,5 @@
   "28jR6yJiWtDfXLEqnqygznCCyHroUCacVqxaT5ghpump"
  ],
  "vitorias": 0,
- "derrotas": 0
+ "derrotas": 1
 }
